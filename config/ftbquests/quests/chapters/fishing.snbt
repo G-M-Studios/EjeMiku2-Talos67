@@ -596,7 +596,7 @@
 			]
 			tasks: [{
 				id: "04B5DA4B46C149B7"
-				item: { count: 1, id: "alcohol_industry:fermentation_barrel" }
+				item: { count: 1, id: "alconautics:distillation_controller" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -604,32 +604,6 @@
 		}
 		{
 			dependencies: ["0DD3AA0BE13B380F"]
-			id: "096FE7AE0CC3C251"
-			rewards: [
-				{
-					id: "08ACBAA9A513D4C7"
-					type: "xp"
-					xp: 105
-				}
-				{
-					id: "54F5D37CFE5314B2"
-					item: {
-						count: 1
-						id: "aquaculture:iron_fishing_rod"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "0D3649D2DA0A6181"
-				item: { count: 1, id: "alcohol_industry:juice_press" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 5.625d
-		}
-		{
-			dependencies: ["096FE7AE0CC3C251"]
 			id: "039408A390C09FF3"
 			rewards: [
 				{
@@ -648,7 +622,7 @@
 			]
 			tasks: [{
 				id: "0AB740CFE891CCC9"
-				item: { count: 1, id: "alcohol_industry:alcohol_boiler" }
+				item: { count: 1, id: "alconautics:dry_chamber" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -674,7 +648,7 @@
 			]
 			tasks: [{
 				id: "0B310F5E8E4394AB"
-				item: { count: 1, id: "alcohol_industry:vodka" }
+				item: { count: 1, id: "alconautics:coil_condenser" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -700,7 +674,7 @@
 			]
 			tasks: [{
 				id: "0C6955B585C044D3"
-				item: { count: 1, id: "alcohol_industry:rum" }
+				item: { count: 1, id: "alconautics:grain_mash_bucket" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -726,14 +700,14 @@
 			]
 			tasks: [{
 				id: "0F51150D5F92143F"
-				item: { count: 1, id: "alcohol_industry:beer" }
+				item: { count: 1, id: "alconautics:grain_moonshine" }
 				type: "item"
 			}]
 			x: 12.0d
 			y: 7.125d
 		}
 		{
-			dependencies: ["096FE7AE0CC3C251"]
+			dependencies: ["039408A390C09FF3"]
 			id: "0543A93B3B66DE95"
 			rewards: [
 				{
@@ -752,7 +726,7 @@
 			]
 			tasks: [{
 				id: "091A82F703073EC1"
-				item: { count: 1, id: "alcohol_industry:cider" }
+				item: { count: 1, id: "alconautics:dandelion_tincture" }
 				type: "item"
 			}]
 			x: 13.5d

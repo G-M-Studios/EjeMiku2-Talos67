@@ -189,55 +189,91 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
-  "alcohol_industry:alcohol_base_fluid_block": {
+  "alconautics:coil_condenser": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:condenser_base": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:distillation_head": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:distillation_tank": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:dry_chamber": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31137055
+  },
+  "alconautics:fruit_mash_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:alcohol_boiler": {
-    "maxWaterDepth": 101,
-    "implosionChance": 0.15540898
-  },
-  "alcohol_industry:apple_juice_block": {
+  "alconautics:fruit_moonshine_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:apple_wine_block": {
+  "alconautics:fruit_moonshine_long_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:beer_block": {
+  "alconautics:fruit_moonshine_strong_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:cider_block": {
+  "alconautics:grain_mash_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:fermentation_barrel": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.3497237
-  },
-  "alcohol_industry:fermented_apple_juice_block": {
+  "alconautics:grain_moonshine_aged_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:juice_press": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.3497237
-  },
-  "alcohol_industry:rum_block": {
+  "alconautics:grain_moonshine_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:tequila_block": {
+  "alconautics:grain_moonshine_long_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:vodka_block": {
+  "alconautics:grain_moonshine_strong_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
-  "alcohol_industry:whiskey_block": {
+  "alconautics:moonshine_bottle": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "alconautics:sugar_mash_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:sugar_moonshine_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:sugar_moonshine_long_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:sugar_moonshine_strong_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:tincture_bottles": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "alconautics:vegetable_mash_liquid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alconautics:vegetable_moonshine_liquid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },

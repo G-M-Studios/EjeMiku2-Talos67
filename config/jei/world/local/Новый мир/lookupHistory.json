@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"ftbquests:missing_item","components":"{\"ftbquests:missing_item\":\"alconautics:distillation_tank\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create_high_seas:seaglide"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create_submarine:industrial_alarm"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create_submarine:barometer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -98,6 +99,5 @@
   {"ingredient":{"id":"createnuclear:raw_uranium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"createnuclear:reactor_cooler"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"createnuclear:default_anti_radiation_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"createnuclear:default_anti_radiation_boots"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"createnuclear:enriched_soul_soil"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"createnuclear:default_anti_radiation_boots"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
