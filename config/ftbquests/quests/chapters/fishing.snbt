@@ -29,7 +29,7 @@
 					id: "60572BDC1EEE5A66"
 					item: {
 						count: 1
-						id: "aquaculture:worm"
+						id: "aquaculture:atlantic_herring"
 					}
 					type: "item"
 				}
@@ -54,7 +54,7 @@
 					id: "599DA2FCB930F899"
 					item: {
 						count: 1
-						id: "aquaculture:bobber"
+						id: "aquaculture:minnow"
 					}
 					type: "item"
 				}
@@ -81,7 +81,7 @@
 					id: "5333B87D627EFB28"
 					item: {
 						count: 1
-						id: "aquaculture:iron_hook"
+						id: "aquaculture:gold_hook"
 					}
 					type: "item"
 				}
@@ -108,7 +108,7 @@
 					id: "76E1503A96AC322B"
 					item: {
 						count: 1
-						id: "aquaculture:fishing_line"
+						id: "aquaculture:carp"
 					}
 					type: "item"
 				}
@@ -135,7 +135,7 @@
 					id: "476B93AD963BA05E"
 					item: {
 						count: 1
-						id: "aquaculture:iron_fishing_rod"
+						id: "aquaculture:redstone_hook"
 					}
 					type: "item"
 				}
@@ -165,7 +165,7 @@
 					id: "272EA97325F80FA6"
 					item: {
 						count: 1
-						id: "aquaculture:gold_fishing_rod"
+						id: "aquaculture:tuna"
 					}
 					type: "item"
 				}
@@ -191,7 +191,7 @@
 					id: "622E90885BE39039"
 					item: {
 						count: 1
-						id: "aquaculture:diamond_fishing_rod"
+						id: "aquaculture:sushi"
 					}
 					type: "item"
 				}
@@ -217,7 +217,7 @@
 					id: "3168C32BBD93311E"
 					item: {
 						count: 1
-						id: "aquaculture:neptunium_fishing_rod"
+						id: "aquaculture:neptunium_nugget"
 					}
 					type: "item"
 				}
@@ -243,7 +243,7 @@
 					id: "7E6162464B1538A0"
 					item: {
 						count: 1
-						id: "aquaculture:gold_fishing_rod"
+						id: "aquaculture:double_hook"
 					}
 					type: "item"
 				}
@@ -270,7 +270,7 @@
 					id: "0B959167C6CB2819"
 					item: {
 						count: 1
-						id: "aquaculture:wooden_fillet_knife"
+						id: "aquaculture:neptunium_pickaxe"
 					}
 					type: "item"
 				}
@@ -299,7 +299,7 @@
 					id: "35B6C81B8E7B7D4D"
 					item: {
 						count: 1
-						id: "aquaculture:fish_fillet_cooked"
+						id: "farmersdelight:fish_stew"
 					}
 					type: "item"
 				}
@@ -326,7 +326,7 @@
 					id: "493D8A9CF59C5814"
 					item: {
 						count: 1
-						id: "aquaculture:fish_fillet_raw"
+						id: "farmersdelight:grilled_salmon"
 					}
 					type: "item"
 				}
@@ -353,7 +353,7 @@
 					id: "063600000ECBF5C5"
 					item: {
 						count: 1
-						id: "aquaculture:worm"
+						id: "aquaculture:treasure_chest"
 					}
 					type: "item"
 				}
@@ -379,7 +379,7 @@
 					id: "0542358A51081BDA"
 					item: {
 						count: 1
-						id: "aquaculture:wooden_fillet_knife"
+						id: "aquaculture:iron_fillet_knife"
 					}
 					type: "item"
 				}
@@ -405,7 +405,7 @@
 					id: "09C9A58770AD0FE7"
 					item: {
 						count: 1
-						id: "aquaculture:iron_hook"
+						id: "aquaculture:atlantic_cod"
 					}
 					type: "item"
 				}
@@ -431,7 +431,7 @@
 					id: "0C880A9403D590F5"
 					item: {
 						count: 1
-						id: "aquaculture:fishing_line"
+						id: "farmersdelight:baked_cod_stew"
 					}
 					type: "item"
 				}
@@ -457,7 +457,7 @@
 					id: "0274528969119FBD"
 					item: {
 						count: 1
-						id: "aquaculture:bobber"
+						id: "crabbersdelight:fish_sandwich"
 					}
 					type: "item"
 				}
@@ -483,7 +483,7 @@
 					id: "0C08E03627F5F741"
 					item: {
 						count: 1
-						id: "aquaculture:iron_hook"
+						id: "aquaculture:perch"
 					}
 					type: "item"
 				}
@@ -509,7 +509,7 @@
 					id: "00750E2C4AB1F0EB"
 					item: {
 						count: 1
-						id: "aquaculture:worm"
+						id: "crabbersdelight:crab_claw"
 					}
 					type: "item"
 				}
@@ -535,7 +535,7 @@
 					id: "06FCDFE42B03B2E4"
 					item: {
 						count: 1
-						id: "aquaculture:bobber"
+						id: "crabbersdelight:crab_cakes"
 					}
 					type: "item"
 				}
@@ -562,7 +562,7 @@
 					id: "08AC5B06619B57E3"
 					item: {
 						count: 1
-						id: "aquaculture:iron_fishing_rod"
+						id: "crabbersdelight:pearl_necklace"
 					}
 					type: "item"
 				}
@@ -589,7 +589,7 @@
 					id: "1815A723775A4296"
 					item: {
 						count: 1
-						id: "aquaculture:fishing_line"
+						id: "aquaculture:atlantic_halibut"
 					}
 					type: "item"
 				}
@@ -641,7 +641,7 @@
 					id: "0323266BB552DD61"
 					item: {
 						count: 1
-						id: "aquaculture:gold_fishing_rod"
+						id: "aquaculture:light_hook"
 					}
 					type: "item"
 				}
@@ -667,7 +667,7 @@
 					id: "0846054BB17228A5"
 					item: {
 						count: 1
-						id: "aquaculture:diamond_fishing_rod"
+						id: "aquaculture:obsidian_hook"
 					}
 					type: "item"
 				}
@@ -693,7 +693,7 @@
 					id: "0353ED1943722B8B"
 					item: {
 						count: 1
-						id: "aquaculture:neptunium_ingot"
+						id: "aquaculture:catfish"
 					}
 					type: "item"
 				}
@@ -719,7 +719,7 @@
 					id: "0E02585202293F31"
 					item: {
 						count: 1
-						id: "aquaculture:neptunium_fishing_rod"
+						id: "aquaculture:neptunium_fillet_knife"
 					}
 					type: "item"
 				}
@@ -731,6 +731,84 @@
 			}]
 			x: 13.5d
 			y: 7.125d
+		}
+		{
+			dependencies: ["0A55258A73410839"]
+			id: "472CB3C89F22178C"
+			rewards: [
+				{
+					id: "E3A7ACAAEB6158F3"
+					type: "xp"
+					xp: 115
+				}
+				{
+					id: "A4D0027034293A51"
+					item: {
+						count: 1
+						id: "aquaculture:note_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "A4D0027034293A51"
+				item: { count: 1, id: "alcorum:rum" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 8.625d
+		}
+		{
+			dependencies: ["0543A93B3B66DE95"]
+			id: "1DB84AA91325AF10"
+			rewards: [
+				{
+					id: "688BF8CAC4189FCD"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "77B71249F8DB217C"
+					item: {
+						count: 1
+						id: "crabbersdelight:shrimp_skewer"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "77B71249F8DB217C"
+				item: { count: 1, id: "alcorum:beer" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 10.125d
+		}
+		{
+			dependencies: ["0543A93B3B66DE95"]
+			id: "445044BA6A50A783"
+			rewards: [
+				{
+					id: "98AAC605F1E366B0"
+					type: "xp"
+					xp: 115
+				}
+				{
+					id: "7CDFB92B6DF1823C"
+					item: {
+						count: 1
+						id: "crabbersdelight:seafood_gumbo"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7CDFB92B6DF1823C"
+				item: { count: 1, id: "alcorum:grog" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 10.125d
 		}
 	]
 }

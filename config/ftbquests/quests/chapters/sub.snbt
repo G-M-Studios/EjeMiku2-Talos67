@@ -24,11 +24,10 @@
 					xp: 35
 				}
 				{
-					count: 2
 					id: "5C2037ACF0DF262B"
 					item: {
 						count: 1
-						id: "minecraft:copper_block"
+						id: "create_submarine:oxygen_bucket"
 					}
 					type: "item"
 				}
@@ -132,11 +131,10 @@
 					xp: 50
 				}
 				{
-					count: 5
 					id: "48387AB5F0CEC0A5"
 					item: {
 						count: 1
-						id: "minecraft:redstone"
+						id: "create_submarine:buoy"
 					}
 					type: "item"
 				}
@@ -159,11 +157,11 @@
 					xp: 45
 				}
 				{
-					count: 16
+					count: 2
 					id: "4C9B9FCC1D20542E"
 					item: {
 						count: 1
-						id: "minecraft:iron_ingot"
+						id: "create:copper_casing"
 					}
 					type: "item"
 				}
@@ -190,7 +188,7 @@
 					id: "04CEE37D56C7C329"
 					item: {
 						count: 1
-						id: "minecraft:copper_block"
+						id: "create:andesite_casing"
 					}
 					type: "item"
 				}
@@ -297,11 +295,11 @@
 					xp: 60
 				}
 				{
-					count: 4
+					count: 2
 					id: "0F193EC8AD620C2A"
 					item: {
 						count: 1
-						id: "minecraft:iron_ingot"
+						id: "create:brass_casing"
 					}
 					type: "item"
 				}
@@ -783,11 +781,11 @@
 					xp: 90
 				}
 				{
-					count: 4
+					count: 3
 					id: "4D1082C2E95DDC1C"
 					item: {
 						count: 1
-						id: "minecraft:iron_ingot"
+						id: "create:precision_mechanism"
 					}
 					type: "item"
 				}

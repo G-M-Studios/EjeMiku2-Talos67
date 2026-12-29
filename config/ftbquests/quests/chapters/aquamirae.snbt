@@ -80,10 +80,11 @@
 					xp: 70
 				}
 				{
+					count: 2
 					id: "09D3AA64758DBA27"
 					item: {
 						count: 1
-						id: "aquamirae:sharp_bones"
+						id: "aquamirae:jellyfish_jelly"
 					}
 					type: "item"
 				}
@@ -162,10 +163,11 @@
 					xp: 60
 				}
 				{
+					count: 2
 					id: "049EC578CB69EA0F"
 					item: {
 						count: 1
-						id: "aquamirae:fin"
+						id: "aquamirae:luminescent_bubble"
 					}
 					type: "item"
 				}
@@ -297,11 +299,10 @@
 					xp: 90
 				}
 				{
-					count: 3
 					id: "5422F945C4B3E1E7"
 					item: {
 						count: 1
-						id: "aquamirae:abyssal_amethyst"
+						id: "aquamirae:maelstrom_vestige"
 					}
 					type: "item"
 				}
@@ -324,11 +325,10 @@
 					xp: 95
 				}
 				{
-					count: 3
 					id: "296A97F3431C57B3"
 					item: {
 						count: 1
-						id: "aquamirae:abyssal_amethyst"
+						id: "aquamirae:dead_sea_scroll"
 					}
 					type: "item"
 				}
@@ -351,11 +351,10 @@
 					xp: 100
 				}
 				{
-					count: 3
 					id: "28976F3C8C234A2B"
 					item: {
 						count: 1
-						id: "aquamirae:abyssal_amethyst"
+						id: "aquamirae:niveis_tear"
 					}
 					type: "item"
 				}
@@ -404,11 +403,10 @@
 					xp: 90
 				}
 				{
-					count: 5
 					id: "2D724C4E8748ED04"
 					item: {
 						count: 1
-						id: "aquamirae:abyssal_amethyst"
+						id: "aquamirae:maze_rose"
 					}
 					type: "item"
 				}
@@ -434,7 +432,7 @@
 					id: "0B4553D59D283F27"
 					item: {
 						count: 1
-						id: "aquamirae:spinefish"
+						id: "aquamirae:treasure_pouch"
 					}
 					type: "item"
 				}
@@ -487,7 +485,7 @@
 					id: "0AA51A8996030CCD"
 					item: {
 						count: 1
-						id: "aquamirae:cooked_spinefish"
+						id: "aquamirae:poseidon_breakfast"
 					}
 					type: "item"
 				}
@@ -510,11 +508,10 @@
 					xp: 95
 				}
 				{
-					count: 4
 					id: "30B1338C2A5D98AC"
 					item: {
 						count: 1
-						id: "aquamirae:oxyhelium"
+						id: "aquamirae:pirate_pouch"
 					}
 					type: "item"
 				}
@@ -540,7 +537,7 @@
 					id: "06B980345FB053BB"
 					item: {
 						count: 1
-						id: "aquamirae:oxyhelium"
+						id: "aquamirae:terrible_fang"
 					}
 					type: "item"
 				}
@@ -566,7 +563,7 @@
 					id: "088753E1D454A131"
 					item: {
 						count: 1
-						id: "aquamirae:logbook"
+						id: "aquamirae:golden_moth_jar"
 					}
 					type: "item"
 				}
