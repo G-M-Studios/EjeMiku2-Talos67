@@ -666,8 +666,11 @@
 				{
 					id: "0846054BB17228A5"
 					item: {
+						components: {
+							"ftbquests:missing_item": "aquaculture:obsidian_hook"
+						}
 						count: 1
-						id: "aquaculture:obsidian_hook"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -737,12 +740,12 @@
 			id: "472CB3C89F22178C"
 			rewards: [
 				{
-					id: "E3A7ACAAEB6158F3"
+					id: "713CE7BA8C0A2BFD"
 					type: "xp"
 					xp: 115
 				}
 				{
-					id: "A4D0027034293A51"
+					id: "145FC1A22E02CECA"
 					item: {
 						count: 1
 						id: "aquaculture:note_hook"
@@ -751,7 +754,7 @@
 				}
 			]
 			tasks: [{
-				id: "A4D0027034293A51"
+				id: "5022528357C062A6"
 				item: { count: 1, id: "alcorum:rum" }
 				type: "item"
 			}]
@@ -768,7 +771,7 @@
 					xp: 110
 				}
 				{
-					id: "77B71249F8DB217C"
+					id: "3BC911054AD92CD8"
 					item: {
 						count: 1
 						id: "crabbersdelight:shrimp_skewer"
@@ -789,12 +792,12 @@
 			id: "445044BA6A50A783"
 			rewards: [
 				{
-					id: "98AAC605F1E366B0"
+					id: "7730E5D30B30A1A4"
 					type: "xp"
 					xp: 115
 				}
 				{
-					id: "7CDFB92B6DF1823C"
+					id: "4FE573314EF6F26E"
 					item: {
 						count: 1
 						id: "crabbersdelight:seafood_gumbo"

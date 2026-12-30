@@ -26,8 +26,11 @@
 				{
 					id: "78DD656515D153E2"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_rod"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_rod"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -35,7 +38,7 @@
 			tasks: [{
 				count: 8L
 				id: "0695469C50F2C373"
-				item: { count: 1, id: "loconautics:industrial_iron_sheet" }
+				item: { components: { "ftbquests:missing_item": "loconautics:industrial_iron_sheet" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -53,8 +56,11 @@
 				{
 					id: "0F6D2D15FA941E83"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_sheet"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_sheet"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -62,7 +68,7 @@
 			tasks: [{
 				count: 8L
 				id: "009FD8DEA4BDFBE9"
-				item: { count: 1, id: "loconautics:industrial_iron_rod" }
+				item: { components: { "ftbquests:missing_item": "loconautics:industrial_iron_rod" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -80,8 +86,11 @@
 				{
 					id: "2A1AA24B66EFC93F"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_sheet"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_sheet"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -89,7 +98,7 @@
 			tasks: [{
 				count: 4L
 				id: "079A803195D0A373"
-				item: { count: 1, id: "loconautics:industrial_pipe" }
+				item: { components: { "ftbquests:missing_item": "loconautics:industrial_pipe" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -107,8 +116,11 @@
 				{
 					id: "2A70110DF23319D3"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_pipe"
+						}
 						count: 1
-						id: "loconautics:industrial_pipe"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -116,7 +128,7 @@
 			tasks: [{
 				count: 4L
 				id: "01EF8D8DAF4BEFE1"
-				item: { count: 1, id: "loconautics:boiler_tubes" }
+				item: { components: { "ftbquests:missing_item": "loconautics:boiler_tubes" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -134,15 +146,18 @@
 				{
 					id: "053BA2A2F777F715"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:boiler_tubes"
+						}
 						count: 1
-						id: "loconautics:boiler_tubes"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "0C6FE2A369DB1149"
-				item: { count: 1, id: "loconautics:andesite_plated_firebox" }
+				item: { components: { "ftbquests:missing_item": "loconautics:andesite_plated_firebox" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -160,8 +175,11 @@
 				{
 					id: "1BC46078C8957743"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:andesite_plated_firebox"
+						}
 						count: 1
-						id: "loconautics:andesite_plated_firebox"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -169,7 +187,7 @@
 			tasks: [{
 				count: 4L
 				id: "0AF2381FB1912B13"
-				item: { count: 1, id: "loconautics:andesite_plated_boiler_body" }
+				item: { components: { "ftbquests:missing_item": "loconautics:andesite_plated_boiler_body" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -187,15 +205,18 @@
 				{
 					id: "0D4A81F6A9AF252D"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_rod"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_rod"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "01D8E8DAD2EE0CB1"
-				item: { count: 1, id: "loconautics:brass_plated_firebox" }
+				item: { components: { "ftbquests:missing_item": "loconautics:brass_plated_firebox" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -213,15 +234,18 @@
 				{
 					id: "04E467489AEE2E7D"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_pipe"
+						}
 						count: 1
-						id: "loconautics:industrial_pipe"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "0166CB82AFBECC2B"
-				item: { count: 1, id: "loconautics:boiler_bogey" }
+				item: { components: { "ftbquests:missing_item": "loconautics:boiler_bogey" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -239,15 +263,18 @@
 				{
 					id: "4485EF3EFF174960"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:andesite_plated_boiler_body"
+						}
 						count: 1
-						id: "loconautics:andesite_plated_boiler_body"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "0B7493D29123E331"
-				item: { count: 1, id: "loconautics:locomotive_valve" }
+				item: { components: { "ftbquests:missing_item": "loconautics:locomotive_valve" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -265,15 +292,18 @@
 				{
 					id: "0F6FBF44D79ED8CA"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:locomotive_valve"
+						}
 						count: 1
-						id: "loconautics:locomotive_valve"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "0F9D118CBA94DAD3"
-				item: { count: 1, id: "loconautics:locomotive_gauge" }
+				item: { components: { "ftbquests:missing_item": "loconautics:locomotive_gauge" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -291,8 +321,11 @@
 				{
 					id: "2F7601A141105B6B"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:locomotive_gauge"
+						}
 						count: 1
-						id: "loconautics:locomotive_gauge"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -300,7 +333,7 @@
 			tasks: [{
 				count: 4L
 				id: "01793D35636AC3F9"
-				item: { count: 1, id: "loconautics:raw_cerisene" }
+				item: { components: { "ftbquests:missing_item": "loconautics:raw_cerisene" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -318,15 +351,18 @@
 				{
 					id: "02234BB35A1ABE05"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:boiler_tubes"
+						}
 						count: 1
-						id: "loconautics:boiler_tubes"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "06EF00870308FEBD"
-				item: { count: 1, id: "loconautics:firebox_stocker" }
+				item: { components: { "ftbquests:missing_item": "loconautics:firebox_stocker" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -352,7 +388,7 @@
 			]
 			tasks: [{
 				id: "041C4D54FA3E3F59"
-				item: { count: 1, id: "loconautics:industrial_fluid_tank" }
+				item: { components: { "ftbquests:missing_item": "loconautics:industrial_fluid_tank" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -370,15 +406,18 @@
 				{
 					id: "28B7ADA0A6B48AD6"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_fluid_tank"
+						}
 						count: 1
-						id: "loconautics:industrial_fluid_tank"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "0BAD110B27FDC1DB"
-				item: { count: 1, id: "loconautics:industrial_pump" }
+				item: { components: { "ftbquests:missing_item": "loconautics:industrial_pump" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -396,8 +435,11 @@
 				{
 					id: "0ECCDDC345D33DAB"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:andesite_plated_firebox"
+						}
 						count: 1
-						id: "loconautics:andesite_plated_firebox"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -405,7 +447,7 @@
 			tasks: [{
 				count: 4L
 				id: "01DED30C9A2E1A17"
-				item: { count: 1, id: "loconautics:hose" }
+				item: { components: { "ftbquests:missing_item": "loconautics:hose" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -423,15 +465,18 @@
 				{
 					id: "0AAB2978EB90D407"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:andesite_plated_boiler_body"
+						}
 						count: 1
-						id: "loconautics:andesite_plated_boiler_body"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
 				id: "0D3EB795FD0EC1E7"
-				item: { count: 1, id: "loconautics:handbrake" }
+				item: { components: { "ftbquests:missing_item": "loconautics:handbrake" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -448,8 +493,11 @@
 				{
 					id: "1697CDCB261F818D"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:raw_cerisene"
+						}
 						count: 1
-						id: "loconautics:raw_cerisene"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -475,8 +523,11 @@
 				{
 					id: "473C70FDB73D3B11"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_sheet"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_sheet"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -502,8 +553,11 @@
 				{
 					id: "4D997521107F37B5"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_pipe"
+						}
 						count: 1
-						id: "loconautics:industrial_pipe"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -529,8 +583,11 @@
 				{
 					id: "3ACE144175ED5ADB"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:boiler_bogey"
+						}
 						count: 1
-						id: "loconautics:boiler_bogey"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -556,8 +613,11 @@
 				{
 					id: "7DB98F53EDFBF123"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:brass_plated_firebox"
+						}
 						count: 1
-						id: "loconautics:brass_plated_firebox"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -583,8 +643,11 @@
 				{
 					id: "4FAD9D0306FB4BA3"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:boiler_tubes"
+						}
 						count: 1
-						id: "loconautics:boiler_tubes"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -613,8 +676,11 @@
 				{
 					id: "755F74F12B065AFC"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:locomotive_gauge"
+						}
 						count: 1
-						id: "loconautics:locomotive_gauge"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -639,8 +705,11 @@
 				{
 					id: "03B732350E99398D"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:brass_plated_firebox"
+						}
 						count: 1
-						id: "loconautics:brass_plated_firebox"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -665,8 +734,11 @@
 				{
 					id: "0CE29107F5B02AED"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:boiler_bogey"
+						}
 						count: 1
-						id: "loconautics:boiler_bogey"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -692,8 +764,11 @@
 				{
 					id: "0671A694585C83EF"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:locomotive_valve"
+						}
 						count: 1
-						id: "loconautics:locomotive_valve"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -717,8 +792,11 @@
 				{
 					id: "3C703C3E536E2FA0"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_rod"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_rod"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -743,8 +821,11 @@
 				{
 					id: "2A6B242146A9A895"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:industrial_iron_sheet"
+						}
 						count: 1
-						id: "loconautics:industrial_iron_sheet"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -785,8 +866,11 @@
 				{
 					id: "03C8B66184ED351F"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:locomotive_gauge"
+						}
 						count: 1
-						id: "loconautics:locomotive_gauge"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -810,8 +894,11 @@
 				{
 					id: "79CABCEC247DB3DA"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:raw_cerisene"
+						}
 						count: 1
-						id: "loconautics:raw_cerisene"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -836,8 +923,11 @@
 				{
 					id: "0E17403BEDDF477B"
 					item: {
+						components: {
+							"ftbquests:missing_item": "loconautics:raw_cerisene"
+						}
 						count: 1
-						id: "loconautics:raw_cerisene"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}

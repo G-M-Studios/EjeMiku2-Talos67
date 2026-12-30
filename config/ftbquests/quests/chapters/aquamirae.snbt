@@ -353,8 +353,11 @@
 				{
 					id: "28976F3C8C234A2B"
 					item: {
+						components: {
+							"ftbquests:missing_item": "aquamirae:niveis_tear"
+						}
 						count: 1
-						id: "aquamirae:niveis_tear"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}

@@ -133,8 +133,11 @@
 				{
 					id: "48387AB5F0CEC0A5"
 					item: {
+						components: {
+							"ftbquests:missing_item": "create_submarine:buoy"
+						}
 						count: 1
-						id: "create_submarine:buoy"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
